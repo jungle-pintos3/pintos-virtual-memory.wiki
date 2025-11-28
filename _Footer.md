@@ -1,1 +1,0 @@
-* [팀 개발 규칙](https://github.com/jungle-pintos3/pintos-virtual-memory/wiki/%ED%8C%80-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99-(Team-Development-Guidelines))
