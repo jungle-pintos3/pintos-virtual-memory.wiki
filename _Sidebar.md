@@ -6,16 +6,8 @@
 
 ---
 
-### 📂 Pintos 프로젝트
-* **Project 1: Threads**
-  * [Alarm Clock](P1-Alarm-Clock)
-  * [Priority Scheduling](P1-Priority)
-* **Project 2: User Programs**
-  * [Argument Passing](P2-Arg-Passing)
-  * [System Calls](P2-System-Calls)
-* **Project 3: Virtual Memory**
-  * [Memory Management](P3-Memory)
-  * [Page Fault Handling](P3-Page-Fault)
+### 📚 Pintos 지식 공유
+* [pintos hash 구조 파헤치기](P1-Alarm-Clock)
 
 ---
 ##### 🔗 Links
