@@ -19,5 +19,5 @@
 
 ---
 ##### 🔗 Links
-* [Jungle Git 저장소](https://github.com/...)
-* [참고 자료 모음](References)
+* [KAIST Pintos 매뉴얼](https://casys-kaist.github.io/pintos-kaist/)
+* [Git 저장소](https://github.com/jungle-pintos3/pintos-virtual-memory)
