@@ -1,7 +1,7 @@
 ## 🏠 [[Home]]
 
 ### 협업 규칙
-* [[팀 개발 규칙]]
+* [[팀 개발 규칙 (Team Development Guidelines)]]
 * [[협업 전략 논의]]
 
 ---
