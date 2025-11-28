@@ -7,7 +7,7 @@
 ---
 
 ### 📚 Pintos 지식 공유
-* [struct 내 익명 unoin](/pintos-virtual-memory/wiki/P1-Alarm-Clock)
+* [struct 내 익명 unoin](/jungle-pintos3/pintos-virtual-memory/wiki/P1-Alarm-Clock)
 
 ---
 ##### 🔗 Links
