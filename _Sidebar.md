@@ -1,7 +1,7 @@
 ## 🏠 [[Home]]
 
 ### 협업 규칙
-* [팀 개발 규칙](Ground-Rules)
+* [팀 개발 규칙](https://github.com/jungle-pintos3/pintos-virtual-memory/wiki/%ED%8C%80-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99-(Team-Development-Guidelines))
 * [코딩 컨벤션](Coding-Convention)
 
 ### 📂 Pintos 프로젝트
