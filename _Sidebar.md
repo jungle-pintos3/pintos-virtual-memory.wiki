@@ -1,10 +1,7 @@
 ## 🏠 [[Home]]
 
-### 🚀 시작하기 (Getting Started)
-* **환경 설정**
-  * [개발 환경 구축](Setup-Environment)
-  * [Docker 사용법](How-to-use-Docker)
-* [팀 그라운드 룰](Ground-Rules)
+### 협업 규칙
+* [팀 개발 규칙](Ground-Rules)
 * [코딩 컨벤션](Coding-Convention)
 
 ### 📂 Pintos 프로젝트
