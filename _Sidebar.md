@@ -7,7 +7,7 @@
 ---
 
 ### 📚 Pintos 지식 공유
-* [struct 내 익명 unoin](/wiki/struct-내-익명-unoin)
+* [struct 내 익명 unoin](/jungle-pintos3/pintos-virtual-memory/wiki/struct-내-익명-unoin)
 
 ---
 ##### 🔗 Links
