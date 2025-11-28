@@ -7,7 +7,7 @@
 ---
 
 ### 📚 Pintos 지식 공유
-* [pintos hash 구조 파헤치기](P1-Alarm-Clock)
+* [struct 내 익명 unoin](P1-Alarm-Clock)
 
 ---
 ##### 🔗 Links
