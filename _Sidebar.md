@@ -1,4 +1,4 @@
-## 🏠 [[Home]]
+## 🏠 [[Pintos vm 3조 Wiki]]
 
 ### 협업 규칙
 * [팀 개발 규칙](/jungle-pintos3/pintos-virtual-memory/wiki/%ED%8C%80-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99-(Team-Development-Guidelines))
@@ -7,7 +7,7 @@
 ---
 
 ### 📚 Pintos 지식 공유
-* [struct 내 익명 unoin](/jungle-pintos3/pintos-virtual-memory/wiki/struct-내-익명-unoin)
+* [[struct 내 익명 unoin]]
 
 ---
 ##### 🔗 Links
