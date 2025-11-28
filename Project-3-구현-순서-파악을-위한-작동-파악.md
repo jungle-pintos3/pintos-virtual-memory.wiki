@@ -58,6 +58,42 @@ sequenceDiagram
 
 ```mermaid
 graph TB
+    subgraph "Time 0: load_segment 직후"
+        S0_SPT["SPT<br/>0x400000: frame=NULL, type=VM_FILE<br/>0x401000: frame=NULL, type=VM_FILE<br/>0x402000: frame=NULL, type=VM_FILE"]
+        S0_PML4["PML4<br/>(empty)"]
+        S0_PM["Physical Memory<br/>(empty)"]
+        
+        S0_SPT -.->|"아직 매핑 없음"| S0_PML4
+    end
+    
+    subgraph "Time 2: Page Fault Handler 종료 후"
+        S2_SPT["SPT<br/>0x400000: frame=0x80000, type=VM_FILE<br/>0x401000: frame=NULL, type=VM_FILE<br/>0x402000: frame=NULL, type=VM_FILE"]
+        S2_PML4["PML4<br/>0x400000 → 0x80000 (P=1)"]
+        S2_PM["Physical Memory<br/>0x80000: [code data]"]
+        
+        S2_SPT -->|"매핑 생성!"| S2_PML4
+        S2_PML4 -->|"참조"| S2_PM
+    end
+    
+    subgraph "Time 4: 두 번째 페이지도 로드 후"
+        S4_SPT["SPT<br/>0x400000: frame=0x80000<br/>0x401000: frame=0x81000<br/>0x402000: frame=NULL"]
+        S4_PML4["PML4<br/>0x400000 → 0x80000 (P=1)<br/>0x401000 → 0x81000 (P=1)"]
+        S4_PM["Physical Memory<br/>0x80000: [code data]<br/>0x81000: [code data]"]
+        
+        S4_SPT --> S4_PML4
+        S4_PML4 --> S4_PM
+    end
+    
+    style S0_PML4 fill:#f44336,color:#fff
+    style S0_PM fill:#f44336,color:#fff
+    style S2_PML4 fill:#ff9800
+    style S2_PM fill:#ff9800
+    style S4_PML4 fill:#4caf50,color:#fff
+    style S4_PM fill:#4caf50,color:#fff
+```
+
+```mermaid
+graph TB
     subgraph "Project 2: Eager Loading"
         A1[load_segment 호출]
         A2[Physical Memory 즉시 할당<br/>palloc_get_page]
