@@ -37,11 +37,11 @@ if (page->operations == &anon_ops) {
 ```
 
 ### 페이지 타입
-1. VM_UNINIT (Uninitialized)
-: 아직 물리 메모리에 할당되지 않은 "약속" 상태의 페이지다. Page fault 발생 시 실제 타입(ANON/FILE)으로 전환된다
+1. VM_UNINIT
+: 페이지는 할당되어 해당하는 struct page는 존재하지만, 아직 물리프레임이 할당되지 않았으며 실제 페이지 내용이 로드되지 않은 상태. 사용자가 해당 페이지에 접근하려고 시도하여 **page fault**가 발생하면, 커널은 `vm_try_handle_fault`를 통해 `uninit_initialize`함수를 호출하여 페이지를 초기화한다. Page fault 발생 시 실제 타입(ANON/FILE)으로 전환된다
 
-2. VM_ANON (Anonymous) 
-: 파일과 연결되지 않은 메모리 페이지이다. 물리 메모리 부족 시 swap-out → swap disk로 이동하고. 다시 접근 시 swap-in → swap disk에서 복원
+2. VM_ANON 
+: 파일과 연결되지 않은 메모리 페이지이다. 실행 파일 내에서 사용하는 스택, 힙과 같은 메모리. 
 
 3. VM_FILE (File-backed) 
 : 파일 시스템의 파일과 연결된 페이지다.
