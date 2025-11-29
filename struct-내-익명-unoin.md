@@ -1,3 +1,4 @@
+### 익명 union 
 
 page내에 union을 보면 이름이 없는 익명 union인걸 볼 수 있다.
 ```
@@ -11,7 +12,7 @@ struct page {
 };
 ```
 
-struct내 선언된 익명 union에는 아래와 같이 바로 접근할 수 있다.
+struct내 선언된 익명 union에는 아래와 같이 **바로 접근**할 수 있다.
 
 ```
 page->uninit;
@@ -19,7 +20,7 @@ page->anon;
 page->file;
 ```
 
-**Union을 사용하는 핵심 이유:**
+**Union을 사용하는 이유:**
 - 한 페이지는 동시에 하나의 타입만 가질 수 있음
 - 메모리 절약: 4개 구조체 중 가장 큰 것의 크기만 차지
 - `operations` 포인터가 현재 어떤 타입인지 결정 (함수 포인터 테이블)
@@ -35,14 +36,12 @@ if (page->operations == &anon_ops) {
 }
 ```
 
-**페이지 타입**
-1. VM_UNINIT (Uninitialized Page)
-- 아직 물리 메모리에 할당되지 않은 "약속" 상태의 페이지
-- Page fault 발생 시 실제 타입(ANON/FILE)으로 전환된다
+### 페이지 타입
+1. VM_UNINIT (Uninitialized)
+: 아직 물리 메모리에 할당되지 않은 "약속" 상태의 페이지다. Page fault 발생 시 실제 타입(ANON/FILE)으로 전환된다
 
-2. VM_ANON (Anonymous Page)
-- 파일과 연결되지 않은 메모리 페이지
-- 물리 메모리 부족 시 swap-out → swap disk로 이동하고. 다시 접근 시 swap-in → swap disk에서 복원
+2. VM_ANON (Anonymous) 
+: 파일과 연결되지 않은 메모리 페이지이다. 물리 메모리 부족 시 swap-out → swap disk로 이동하고. 다시 접근 시 swap-in → swap disk에서 복원
 
-3. VM_FILE (File-backed Page)
-- 파일 시스템의 파일과 연결된 페이지
+3. VM_FILE (File-backed) 
+: 파일 시스템의 파일과 연결된 페이지다.
