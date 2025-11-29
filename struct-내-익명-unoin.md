@@ -23,7 +23,7 @@ page->file;
 **Union을 사용하는 이유:**
 - 한 페이지는 동시에 하나의 타입만 가질 수 있음
 - 메모리 절약: 4개 구조체 중 가장 큰 것의 크기만 차지
-- `operations` 포인터가 현재 어떤 타입인지 결정 [참고: Function Pointer in C](https://www.geeksforgeeks.org/c/function-pointer-in-c/)
+- `operations` 포인터가 현재 어떤 타입인지 결정 ([참고: Function Pointer in C](https://www.geeksforgeeks.org/c/function-pointer-in-c/))
 
 ```c
 // operations 포인터로 현재 타입 확인
