@@ -1,5 +1,7 @@
 - 하나의 ELF파일에는 여러 개의 program header가 있다
 - program header는 세그먼트마다 하나씩 존재한다
+> 참고) 세그먼트란?
+>  동일한 메모리 속성(read-only, writable, ...)을 가진 하나 또는 그 이상의 섹션의 집합
 
 ```
 hello.c (파일 1개)
